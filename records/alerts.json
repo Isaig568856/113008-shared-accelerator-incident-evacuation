@@ -1,0 +1,24 @@
+[
+  {
+    "id": "a",
+    "host": "h1",
+    "card": "g1",
+    "process": "p1",
+    "scope": "undetermined",
+    "at": 31
+  },
+  {
+    "id": "expand",
+    "host": "h1",
+    "card": "g1",
+    "scope": "physical",
+    "at": 44
+  },
+  {
+    "id": "clean-old",
+    "card": "g1",
+    "scope": "physical",
+    "cycle": "cycle-0",
+    "at": 15
+  }
+]

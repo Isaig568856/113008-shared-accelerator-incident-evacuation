@@ -1,0 +1,24 @@
+[
+  {
+    "id": "j1",
+    "tenant": "alpha",
+    "card": "g1",
+    "process": "p1",
+    "checkpoint": "c-a",
+    "movable": true
+  },
+  {
+    "id": "j2",
+    "tenant": "beta",
+    "card": "g1",
+    "process": "p2",
+    "checkpoint": "c-b",
+    "movable": false
+  },
+  {
+    "id": "j3",
+    "tenant": "gamma",
+    "card": "g2",
+    "process": "p3"
+  }
+]

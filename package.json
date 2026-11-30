@@ -1,0 +1,12 @@
+{
+  "name": "shared-accelerator-incident-evacuation",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": "22.23.4"
+  },
+  "scripts": {
+    "test": "node --test inventory.test.cjs",
+    "inventory": "node inventory.cjs"
+  }
+}

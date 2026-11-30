@@ -1,0 +1,29 @@
+[
+  {
+    "id": "g1",
+    "host": "h1",
+    "tenants": [
+      "alpha",
+      "beta"
+    ]
+  },
+  {
+    "id": "g2",
+    "host": "h1",
+    "tenants": [
+      "gamma"
+    ]
+  },
+  {
+    "id": "g3",
+    "host": "h3",
+    "capacity": 1,
+    "residue": "unconfirmed"
+  },
+  {
+    "id": "g4",
+    "host": "h4",
+    "capacity": 1,
+    "residue": "clear"
+  }
+]
