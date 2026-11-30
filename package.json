@@ -6,7 +6,8 @@
     "node": "22.23.4"
   },
   "scripts": {
-    "test": "node --test inventory.test.cjs",
-    "inventory": "node inventory.cjs"
+    "test": "node --test",
+    "inventory": "node inventory.cjs",
+    "respond": "node responder-cli.cjs"
   }
 }
